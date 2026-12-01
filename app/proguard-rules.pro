@@ -1,0 +1,3 @@
+-keep class com.suraj.floatingvolume.** { *; }
+-keepclassmembers class * extends android.app.Service { *; }
+-dontwarn **
